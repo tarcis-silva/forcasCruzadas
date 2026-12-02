@@ -2837,6 +2837,36 @@
       "versao": 1,
       "data": "2026-12-02",
       "filename": "473.json"
+    },
+    {
+      "id": 474,
+      "versao": 1,
+      "data": "2026-12-03",
+      "filename": "474.json"
+    },
+    {
+      "id": 475,
+      "versao": 1,
+      "data": "2026-12-04",
+      "filename": "475.json"
+    },
+    {
+      "id": 476,
+      "versao": 1,
+      "data": "2026-12-05",
+      "filename": "476.json"
+    },
+    {
+      "id": 477,
+      "versao": 1,
+      "data": "2026-12-06",
+      "filename": "477.json"
+    },
+    {
+      "id": 478,
+      "versao": 1,
+      "data": "2026-12-07",
+      "filename": "478.json"
     }
   ]
 }
